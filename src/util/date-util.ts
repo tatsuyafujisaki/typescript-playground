@@ -1,4 +1,4 @@
-function japaneseDate(date: Date = new Date()): string {
+function japaneseDate(date = new Date()): string {
   return new Intl.DateTimeFormat('ja-JP-u-ca-japanese', {
     era: 'long',
     year: 'numeric',
@@ -7,13 +7,13 @@ function japaneseDate(date: Date = new Date()): string {
   }).format(date);
 }
 
-function yesterday(date: Date = new Date()): Date {
+function yesterday(date = new Date()): Date {
   const d = new Date(date);
   d.setDate(d.getDate() - 1);
   return d;
 }
 
-function yyyymmdd(date: Date = new Date()): string {
+function yyyymmdd(date = new Date()): string {
   const yyyy = date.getFullYear().toString();
   const mm = (date.getMonth() + 1).toString().padStart(2, '0');
   const dd = date.getDate().toString().padStart(2, '0');
