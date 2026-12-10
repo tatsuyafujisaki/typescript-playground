@@ -1,5 +1,6 @@
 {
   "devDependencies": {
+    "@biomejs/biome": "latest",
     "@types/node": "latest",
     "playwright": "latest",
     "typescript": "latest"

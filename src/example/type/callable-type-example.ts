@@ -1,5 +1,5 @@
 type MyCallable = () => string;
 
-const mc: MyCallable = () => 'Hello';
+const mc: MyCallable = () => "Hello";
 
 console.log(mc());

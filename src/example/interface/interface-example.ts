@@ -7,17 +7,17 @@ interface MyInterface1 {
 
 const mi: MyInterface1 = {
   x: 42,
-  iAmReadOnly: 'a',
+  iAmReadOnly: "a",
   f1() {
-    console.log('Hello');
+    console.log("Hello");
   },
   f2() {
-    return 'Hello';
+    return "Hello";
   },
 };
 
 mi.x = 43;
-mi.x = 'a';
+mi.x = "a";
 // mi.iAmReadOnly = 'a'; // Error because it is read-only.
 
 mi.f1();

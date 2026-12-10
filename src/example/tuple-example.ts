@@ -8,4 +8,4 @@ function doSomething(triple: [boolean, number, string]) {
   console.log(typeof triple[2]);
 }
 
-doSomething([true, 42, 'a']);
+doSomething([true, 42, "a"]);
